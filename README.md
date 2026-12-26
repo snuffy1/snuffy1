@@ -12,7 +12,7 @@
 
 - 🌱 I’m currently learning **Gsap**
 
-- 👨‍💻 All of my projects are available at [Portfolio](https://new-portfolio-henna-omega.vercel.app/)
+- 👨‍💻 All of my projects are available at [Portfolio](https://www.aayushmalla.info.np/)
 
 - 💬 Ask me about **react js, next js and three js**
 
